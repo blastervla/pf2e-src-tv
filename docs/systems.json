@@ -1,0 +1,12 @@
+{
+  "systems": [
+    {
+      "id": "pf2e",
+      "name": "Pathfinder 2e (Remaster)",
+      "abbreviation": "PF2e",
+      "version": "0.1.1",
+      "min_app_version": "1.2.0",
+      "path": "pf2e"
+    }
+  ]
+}

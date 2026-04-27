@@ -1,0 +1,14 @@
+{
+  "pack": {
+    "key": "pf2e-src-tv",
+    "title": "PF2e Source: Treasure Vault",
+    "description": "PF2e content pack for source Treasure Vault.",
+    "sources": [
+      "tv"
+    ]
+  },
+  "counts": {
+    "resource_instances": 1126,
+    "source_instances": 1
+  }
+}
